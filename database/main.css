@@ -1,0 +1,58 @@
+@charset "utf-8";
+
+* {
+    font-family: "Noto Sans JP", sans-serif;
+}
+
+[v-cloak] {
+  display: none;
+  opacity: 0;
+}
+
+@keyframes cloak-in {
+  0% { opacity: 0; }
+}
+
+#app {
+  animation: cloak-in 1s;
+}
+
+.fv-btn {
+    display: none;
+    position: absolute;
+    top: 1px;
+    right: 1px;
+    bottom: 0;
+}
+
+.db:hover .fv-btn {
+    display: block;
+}
+
+.favorite-player {
+    position: absolute;
+    top: -4px;
+    left: 0;
+    font-size: 0.9em;
+}
+
+table tr:nth-child(9) {
+    border-bottom: 1px solid black;
+}
+
+table tr:nth-child(17) {
+    border-bottom: 1px solid black;
+}
+
+table tr:nth-child(21) {
+    border-bottom: 1px solid black;
+}
+
+table td:nth-child(7) {
+    border-right: 1px solid black;
+}
+
+table th {
+    color: rgba(0, 0, 0, .6) !important;
+    font-size: 0.9em;
+}
