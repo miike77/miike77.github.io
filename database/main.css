@@ -13,7 +13,7 @@
   0% { opacity: 0; }
 }
 
-#app {
+main {
   animation: cloak-in 1s;
 }
 
@@ -36,18 +36,6 @@
     font-size: 0.9em;
 }
 
-table tr:nth-child(9) {
-    border-bottom: 1px solid black;
-}
-
-table tr:nth-child(17) {
-    border-bottom: 1px solid black;
-}
-
-table tr:nth-child(21) {
-    border-bottom: 1px solid black;
-}
-
 table td:nth-child(7) {
     border-right: 1px solid black;
 }
@@ -55,4 +43,37 @@ table td:nth-child(7) {
 table th {
     color: rgba(0, 0, 0, .6) !important;
     font-size: 0.9em;
+}
+
+.pos-icon {
+    position: absolute;
+    top: 0;
+    right: 0;
+    font-size: 0.6em;
+    background-color: #fff;
+    opacity: 0.7;
+}
+
+table[data-table-class="0"] td:nth-child(9) {
+    border-right: 1px solid gray;
+}
+
+table[data-table-class="0"] tr:nth-child(17) {
+    border-bottom: 1px solid black;
+}
+
+table[data-table-class="0"] tr:nth-child(21) {
+    border-bottom: 1px solid black;
+}
+
+table[data-table-class="0"] tr:nth-child(9) {
+    border-bottom: 1px solid black;
+}
+
+table[data-table-class="2"] tr:nth-child(9) {
+    border-bottom: 1px solid black;
+}
+
+table[data-table-class="2"] tr:nth-child(17) {
+    border-bottom: 1px solid black;
 }
